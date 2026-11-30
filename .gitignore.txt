@@ -1,0 +1,23 @@
+# PyTorch checkpoints & data
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.h5
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and outputs
+*.log
+results/
+outputs/
+runs/
+
+# IDE
+.vscode/
+.idea/
+*.ipynb_checkpoints
